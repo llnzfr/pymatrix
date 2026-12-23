@@ -1,0 +1,6 @@
+- id: pymatrix
+  name: pymatrix
+  description: Check that requires-python, the CI matrix and the classifiers agree.
+  entry: pymatrix
+  language: python
+  pass_filenames: false

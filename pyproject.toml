@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pymatrix"
+version = "0.1.0"
+description = "Check that requires-python, the CI test matrix and the Python classifiers agree."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "llnzfr", email = "263035196+llnzfr@users.noreply.github.com" }]
+keywords = ["python", "ci", "github-actions", "requires-python", "classifiers", "matrix", "cli"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://github.com/llnzfr/pymatrix"
+Issues = "https://github.com/llnzfr/pymatrix/issues"
+
+[project.scripts]
+pymatrix = "pymatrix.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
